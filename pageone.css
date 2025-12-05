@@ -1,0 +1,114 @@
+*{
+    padding: 0;margin: 0;
+}
+
+    body{
+    background-image: url('https://t3.ftcdn.net/jpg/06/81/43/82/360_F_681438274_Jn0hKanie9OYLvUcS1CSHfGYikBwnrSQ.jpg');width: 100%;height: 100vh;background-position: center;background-size: cover;
+}
+header{
+    width: 100%;height: 100vh;display: flex;justify-content: center;align-items: center;flex-direction: column;
+}
+.head{
+    position: relative;padding: 60px 130px;border: 3px solid #7b00ff;  ;border-radius: 50%;
+}
+.mouse{
+    display: flex;justify-content: end;margin-right: 50px;font-size: 25px;
+    animation: mouseUpDown 2s infinite;  
+}
+
+@keyframes mouseUpDown{
+     0% {
+        transform: translateY(-30px);
+    }
+   
+    100% {
+        transform: translateY(10);
+    }
+}
+
+.head::before {
+    content: "";
+    position: absolute;
+    top: -5px;
+    left: -5px;
+    right: -5px;
+    bottom: -5px;
+    border-radius: 50%;
+    background: linear-gradient(45deg, #00d9ff, #7b00ff, #ff00c8);
+    z-index: -1;
+    filter: blur(10px);
+}
+.head h1{
+    font-size: 200px;color: palevioletred;
+}
+.head-text-one h2{
+    font-style: italic;color: #ff00c8;padding: 10px;font-size: 30px;text-shadow: 0 0 10px #ff4bd1;
+
+}
+.btn{
+    margin: 30px;font-weight: bold;font-size: 20px;font-style: italic; padding: 20px 40px;border-radius: 30px; border: none;color: white;   background: linear-gradient(45deg, #ff00f7, #ff0080, #e412b6);
+}
+.btn:hover{
+    background:linear-gradient(45deg, #ff00f788, #ff0080, #e412ddd2);
+}
+
+.count {
+    font-size: 150px;
+    font-weight: bold;
+    color: purple;
+    position: relative;
+}
+
+.count::before {
+    content: "3";
+    animation: countdown 2s steps(1) forwards;
+}
+
+@keyframes countdown {
+    0%   { content: "3"; }
+    33%  { content: "2"; }
+    66%  { content: "1"; }
+    100% { content: "0"; }
+}
+
+/* Responsive for tablets and mobiles */
+@media screen and (max-width: 768px) {
+    .head {
+        padding: 40px 80px; /* smaller padding for mobile */
+    }
+
+    .head h1.count {
+        font-size: 120px; /* countdown number smaller on mobile */
+    }
+
+    .head-text-one h2 {
+        font-size: 22px; /* smaller text */
+        padding: 8px;
+    }
+
+    .btn {
+        font-size: 18px;
+        padding: 15px 30px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .head {
+        padding: 30px 50px;
+    }
+
+    .head h1.count {
+        font-size: 80px; /* very small screens */
+    }
+
+    .head-text-one h2 {
+        font-size: 18px;
+        padding: 5px;
+        text-align: center;
+    }
+
+    .btn {
+        font-size: 16px;
+        padding: 12px 25px;
+    }
+}

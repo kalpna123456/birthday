@@ -1,0 +1,98 @@
+*{
+    margin: 0;padding: 0;
+}
+body{
+    background-image: url('https://img.freepik.com/free-photo/top-view-happy-birthday-candles-with-frame_23-2148726132.jpg?semt=ais_hybrid&w=740&q=80');
+    width: 100%;height: 100vh;background-position: center;background-size: cover;
+}
+.head{
+    display: flex;justify-content: start;align-items: center;width: 100%;height: 100vh;flex-direction: column;
+}
+.head-text h2{
+    color: skyblue;font-style: italic;font-size: 40px;text-align: center;margin-top: 30px;
+}
+.head-text h3{
+    color: red;font-style: italic;font-size: 20px;text-align: center;
+}
+.head-btn{
+    text-align: center;
+}
+.btn{
+    margin: 10px ;font-weight: bold;font-size: 20px;font-style: italic; padding: 20px 40px;border-radius: 30px; border: none;color: white;   background: linear-gradient(45deg, #ff00f7, #ff0080, #e412b6);
+}
+.btn:hover{
+    background:linear-gradient(45deg, #ff00f788, #ff0080, #e412ddd2);
+}
+.hover{
+    display: flex;justify-content: end;align-items: end;
+}
+
+
+.hover-change {
+    width: 400px;
+    height: 400px;
+    background-image: url('https://i.pinimg.com/736x/de/4e/57/de4e5774bb88ae9e5a838dba5e97554e.jpg');
+    background-size: cover;
+    background-position: center;
+    border-radius: 40px;
+    border: 5px solid palevioletred;
+}
+.mouse{
+    display: flex;justify-content: end;margin-right: 50px;font-size: 25px;
+    animation: mouseUpDown 2s infinite;  
+}
+
+@keyframes mouseUpDown{
+     0% {
+        transform: translateY(-50px);
+    }
+   
+    100% {
+        transform: translateY(10);
+    }
+}
+
+
+/* Hover par slideshow chalega */
+.hover-change:hover {
+    animation: hoverSlide 10s steps(6) infinite;
+}
+
+@keyframes hoverSlide {
+    0%   { background-image: url('https://i.pinimg.com/236x/0d/fc/1b/0dfc1b862e70ffa8df05366a68cfed2b.jpg');}
+    20%  { background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTALiQ_zwmbK5013VUX3xKIYnny1NqV_ycpTg&s');}
+    40%  { background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmtwf9Wliu8UH5wYxqrlqbyeaNB7o5FMjGoQ&s');}
+    60%  { background-image: url('https://i.pinimg.com/236x/42/8c/4d/428c4dee47fe8f7fd15663347386678a.jpg'); }
+    80%  { background-image: url('https://i.pinimg.com/236x/02/a0/ae/02a0aeaaa4edbc2ba0aa4ba702bed0b7.jpg'); }
+    100% { background-image: url('https://i.pinimg.com/originals/64/1c/67/641c672da9a8244605a2c9e851692dcd.jpg'); }
+}
+
+
+@media (max-width: 1024px) {
+    .head-text h2 {
+        font-size: 35px;
+    }
+    .head-text h3 {
+        font-size: 18px;
+    }
+    .hover-change {
+        width: 300px;
+        height: 300px;
+    }
+    .hover-change-one, .hover-change-two {
+        width: 160px;
+        height: 250px;
+    }
+    .btn {
+        font-size: 18px;
+        padding: 15px 30px;
+    }
+}
+
+
+
+
+
+
+
+
